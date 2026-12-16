@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.4 (unreleased)
+- Bump the `guava` pin from `32.0.1-jre` to `33.7.2-jre` in `lein-finagle-clojure/` and in the `thrift/` `:dev` profile (GHSA-xxph-c9ww-hj94). Neither reaches library consumers at runtime: the plugin runs at build time and the `:dev` profile is test-only.
+
 ## 1.0.3 / 2026-12-16
 - First published release with the netty `4.1.137.Final` pins listed under 1.0.2: the 1.0.2 tag was cut, but its artifacts were never published.
 - `http` and `thrift` now depend on the released `finagle-clojure/core` version instead of a `-SNAPSHOT`, and `lein-finagle-clojure` moves to `1.0.3` with the other modules.

@@ -15,7 +15,7 @@
                                       ;; CVE pins for vulnerable transitives of tls-extensions;
                                       ;; aws-java-sdk-core is pinned alongside s3 so the two stay aligned
                                       [com.google.code.gson/gson "2.10.1"]
-                                      [com.google.guava/guava "32.0.1-jre"]
+                                      [com.google.guava/guava "33.7.2-jre"]
                                       [com.amazonaws/aws-java-sdk-s3 "1.12.797"]
                                       [com.amazonaws/aws-java-sdk-core "1.12.797"]]
                      :resource-paths ["test/resources"]
