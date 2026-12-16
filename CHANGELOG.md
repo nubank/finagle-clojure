@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 / 2026-12-16
+- Bump the aligned jackson pin set (core, databind, annotations, module-scala_2.13) in `core/`, `http/`, `thrift/` and `lein-finagle-clojure/` from `2.18.9` to `2.18.13`.
+
+Clears GHSA-q4xh-88c3-wmh7, GHSA-wjgm-6hv5-3cvf and GHSA-gx83-3vf8-gh7j (12 Dependabot alerts, patched in `2.18.10`). `2.18.13` rather than `2.18.10` because `2.18.10` is still affected by GHSA-cxp5-3px4-pw24 and GHSA-wv8q-qhhj-9h54 (patched in `2.18.11`).
+
 ## 1.0.2 / 2026-09-02
 - Bump the aligned netty pin set in `http/` and `thrift/` from `4.1.135.Final` to `4.1.137.Final`.
 
