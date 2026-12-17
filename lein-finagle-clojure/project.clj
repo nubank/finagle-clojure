@@ -20,7 +20,7 @@
                  [org.apache.thrift/libthrift "0.12.0"]
                  [org.scala-lang/scala-library "2.13.16"]
                  [org.codehaus.plexus/plexus-utils "3.6.1"]
-                 [com.google.guava/guava "32.0.1-jre"]
+                 [com.google.guava/guava "33.7.2-jre"]
                  [org.apache.httpcomponents/httpclient "4.5.14"]
                  [com.fasterxml.jackson.core/jackson-core "2.18.13"]
                  [com.fasterxml.jackson.core/jackson-databind "2.18.13"]
